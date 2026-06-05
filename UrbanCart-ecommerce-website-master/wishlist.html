@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist - UrbanCart</title>
+  <link rel="shortcut icon" href="./assets/images/logo/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style-prefix.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="overlay" data-overlay></div>
+
+  <div class="notification-toast closed" data-toast>
+    <button class="toast-close-btn" data-toast-close>
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+    <div class="toast-banner">
+      <img src="./assets/images/products/jewellery-1.jpg" alt="Product" width="80" height="70">
+    </div>
+    <div class="toast-detail">
+      <p class="toast-message">Added to cart</p>
+      <p class="toast-title">Product</p>
+      <p class="toast-meta"><time datetime="PT0M">Just now</time></p>
+    </div>
+  </div>
+
+  <header>
+    <div class="header-top">
+      <div class="container">
+        <ul class="header-social-container">
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+        </ul>
+        <div class="header-alert-news">
+          <p><b>Free Shipping</b> This Week Order Over - <span data-price-static>&#8377;4,999</span></p>
+        </div>
+        <div class="header-top-actions">
+          <select name="currency">
+            <option value="inr">INR &#8377;</option>
+            <option value="usd">USD $</option>
+          </select>
+          <select name="language">
+            <option value="en-US">English</option>
+            <option value="hi-IN">Hindi</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container">
+        <a href="./index.html" class="header-logo">
+          <img src="./assets/images/logo/logo.svg" alt="UrbanCart logo" width="170" height="36">
+        </a>
+        <div class="header-search-container">
+          <input type="search" name="search" class="search-field" placeholder="Enter your product name...">
+          <button class="search-btn"><ion-icon name="search-outline"></ion-icon></button>
+        </div>
+        <div class="header-user-actions">
+          <button class="action-btn"><ion-icon name="person-outline"></ion-icon></button>
+          <a href="./wishlist.html" class="action-btn" aria-label="Open wishlist">
+            <ion-icon name="heart-outline"></ion-icon>
+            <span class="count">0</span>
+          </a>
+          <a href="./cart.html" class="action-btn" aria-label="Open cart">
+            <ion-icon name="bag-handle-outline"></ion-icon>
+            <span class="count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="desktop-navigation-menu">
+      <div class="container">
+        <ul class="desktop-menu-category-list">
+          <li class="menu-category"><a href="./index.html" class="menu-title">Home</a></li>
+          <li class="menu-category"><a href="./index.html#fashion-products" class="menu-title">Fashion</a></li>
+          <li class="menu-category"><a href="./index.html#footwear-products" class="menu-title">Footwear</a></li>
+          <li class="menu-category"><a href="./index.html#jewelry-products" class="menu-title">Jewelry</a></li>
+          <li class="menu-category"><a href="./index.html#electronics-products" class="menu-title">Electronics</a></li>
+          <li class="menu-category"><a href="./cart.html" class="menu-title">Cart</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="mobile-bottom-navigation">
+      <button class="action-btn" data-mobile-menu-open-btn><ion-icon name="menu-outline"></ion-icon></button>
+      <a href="./cart.html" class="action-btn" aria-label="Open cart">
+        <ion-icon name="bag-handle-outline"></ion-icon>
+        <span class="count">0</span>
+      </a>
+      <a href="./index.html" class="action-btn" aria-label="Home"><ion-icon name="home-outline"></ion-icon></a>
+      <a href="./wishlist.html" class="action-btn" aria-label="Open wishlist">
+        <ion-icon name="heart-outline"></ion-icon>
+        <span class="count">0</span>
+      </a>
+      <button class="action-btn" data-mobile-menu-open-btn><ion-icon name="grid-outline"></ion-icon></button>
+    </div>
+
+    <nav class="mobile-navigation-menu has-scrollbar" data-mobile-menu>
+      <div class="menu-top">
+        <h2 class="menu-title">Menu</h2>
+        <button class="menu-close-btn" data-mobile-menu-close-btn><ion-icon name="close-outline"></ion-icon></button>
+      </div>
+      <ul class="mobile-menu-category-list">
+        <li class="menu-category"><a href="./index.html" class="menu-title">Home</a></li>
+        <li class="menu-category"><a href="./wishlist.html" class="menu-title">Wishlist</a></li>
+        <li class="menu-category"><a href="./cart.html" class="menu-title">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shopping-page" data-shopping-page="wishlist">
+      <div class="container">
+        <div class="shopping-header">
+          <div>
+            <h1 class="shopping-title">Wishlist</h1>
+            <p class="shopping-subtitle">Keep favorites close and add them to your cart anytime.</p>
+          </div>
+          <p class="shopping-count" data-shopping-count>0 items</p>
+        </div>
+
+        <div class="shopping-empty" data-empty-state>
+          <ion-icon name="heart-outline"></ion-icon>
+          <h2>Your wishlist is empty</h2>
+          <p>Tap the heart on any product to save it here.</p>
+          <a href="./index.html" class="continue-shopping">Explore products</a>
+        </div>
+        <div class="shopping-list" data-shopping-list hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">
+      <div class="container">
+        <img src="./assets/images/payment.png" alt="payment method" class="payment-img">
+        <p class="copyright">Copyright &copy; <a href="./index.html">UrbanCart</a> all rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
